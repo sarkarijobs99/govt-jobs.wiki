@@ -1,7 +1,5 @@
 In India there are huge vacancies in Sarkari Naukri (Latest Government Jobs). Many youngsters in India have a dream to start their career in the government sector. It's very important to track and find the relevant latest govt jobs 2020. Nowadays, maximum people have smartphones in India. In this smartphone there are millions of mobile apps available on the internet. The job aspirants who are looking for sarkari jobs this app will help to track the vacancies in India. The below 5 best mobile app details are provided. These mobile apps will help to track the latest [government jobs vacancy 2020](https://www.9govtjobs.com) in India.
 
-https://www.9govtjobs.com
-
 
 Naukri.com
 
